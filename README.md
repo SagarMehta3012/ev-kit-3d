@@ -1,8 +1,10 @@
 # EV Powertrain Kit Lab 3D
 
-An interactive 3D simulator of an electric two-wheeler powertrain training kit. Learners fit the parts, join the sockets with cords, switch the kit ON, run the motor and measure voltage and current, all in the browser.
+An interactive 3D simulator of an electric two-wheeler powertrain training kit. The kit starts as a closed trolley case. Learners click OPEN, fit the parts, join the sockets with cords, switch the kit ON, run the motor and measure voltage and current, all in the browser.
 
 **Open the live app:** https://ev-kit-3d.streamlit.app
+
+![The kit as a closed trolley case with the OPEN button](docs/trolley.png)
 
 ![The 3D kit with the reference wiring in place and the motor running](docs/screenshot.png)
 
@@ -12,6 +14,7 @@ ITI and B.Tech learners, and trainers who want to show or practise EV wiring bef
 
 ## What you can do
 
+- **Open the case.** Click OPEN and the trolley lies down on the bench and opens. Close kit packs it again.
 - **Look at the kit from any side.** Drag to turn it, scroll or pinch to zoom.
 - **Build it.** Fit 29 parts, then join the sockets with BS-2 and BS-4 cords.
 - **Learn why.** A card explains the reason for each connection.
@@ -22,7 +25,7 @@ ITI and B.Tech learners, and trainers who want to show or practise EV wiring bef
 - **Practise.** Open any of the 28 practicals. The kit then shows only the cords of that practical.
 - **Find faults.** Set a fault and find it with the meters.
 
-A step-by-step guide opens on the first visit. You can open it again from Help (?).
+A step-by-step guide starts when the case opens for the first time. You can open it again from Help (?).
 
 ## Switch order
 
@@ -38,7 +41,7 @@ A step-by-step guide opens on the first visit. You can open it again from Help (
 | `index.html` | The complete simulator in one file |
 | `streamlit_app.py` | Shows the simulator full screen in Streamlit |
 | `requirements.txt` | The Streamlit version to install |
-| `docs/screenshot.png` | The picture on this page |
+| `docs/` | The pictures on this page |
 
 ## Run it on your computer
 
